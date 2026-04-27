@@ -62,7 +62,7 @@ uv run main.py
 
 ## 📊 Demonstração
 
-Abaixo, um exemplo de como o alerta é exibido no Discord após o processamento do script:
+Abaixo, um exemplo de como o alerta é exibido no Discord após o processamento do script (alerta gerado por um falso positivo de um possivel rootcheck):
 
 (![Demonstração do Alerta no Discord, gerado por um falso positivo de um rootcheck](image.png))
 
